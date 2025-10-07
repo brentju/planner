@@ -1,0 +1,51 @@
+[
+  {
+    "id": "cat-1",
+    "name": "CS149",
+    "color": "#3b82f6",
+    "createdAt": "2025-10-01T10:00:00.000Z",
+    "updatedAt": "2025-10-07T02:49:38.203Z"
+  },
+  {
+    "id": "cat-2",
+    "name": "Recruiting",
+    "color": "#10b981",
+    "createdAt": "2025-10-01T10:00:00.000Z",
+    "updatedAt": "2025-10-01T10:00:00.000Z"
+  },
+  {
+    "id": "cat-3",
+    "name": "Life",
+    "color": "#f59e0b",
+    "createdAt": "2025-10-01T10:00:00.000Z",
+    "updatedAt": "2025-10-01T10:00:00.000Z"
+  },
+  {
+    "id": "cat-1759805384803-eexxajf0g",
+    "name": "CS224V",
+    "color": "#84cc16",
+    "createdAt": "2025-10-07T02:49:44.803Z",
+    "updatedAt": "2025-10-07T02:49:44.803Z"
+  },
+  {
+    "id": "cat-1759805391361-wjv0l9f2g",
+    "name": "CS238",
+    "color": "#3b82f6",
+    "createdAt": "2025-10-07T02:49:51.361Z",
+    "updatedAt": "2025-10-07T02:49:51.361Z"
+  },
+  {
+    "id": "cat-1759805421384-5hkq4rq0g",
+    "name": "CS146S (CA)",
+    "color": "#8b5cf6",
+    "createdAt": "2025-10-07T02:50:21.384Z",
+    "updatedAt": "2025-10-07T02:50:25.040Z"
+  },
+  {
+    "id": "cat-1759805960651-m5mrleqbh",
+    "name": "Section Leading",
+    "color": "#10b981",
+    "createdAt": "2025-10-07T02:59:20.651Z",
+    "updatedAt": "2025-10-07T02:59:20.651Z"
+  }
+]
